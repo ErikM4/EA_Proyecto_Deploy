@@ -24,6 +24,7 @@ services:
       JWT_REFRESH_SECRET: "${JWT_REFRESH_SECRET:?falta JWT_REFRESH_SECRET en el fichero de entorno}"
       JWT_EXPIRES_IN: "${JWT_EXPIRES_IN:-15m}"
       JWT_REFRESH_EXPIRES_IN: "${JWT_REFRESH_EXPIRES_IN:-7d}"
+      GOOGLE_CLIENT_ID: "${GOOGLE_CLIENT_ID:503155104077-c9i5gmrsj10uj3tt1o655g5vefncbl1n.apps.googleusercontent.com,503155104077-vobdda69v9nbb45a7ug80q6auglhiio2.apps.googleusercontent.com,503155104077-eln0ibvjcil8bkhdpq0k1tptoeu6g3ij.apps.googleusercontent.com}"
     depends_on:
       - mongodb
     networks:
